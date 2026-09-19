@@ -28,12 +28,12 @@ public class SlimeItemLayer extends RenderLayer<LivingEntityRenderState, SlimeMo
                 return;
             }
             poseStack.pushPose();
-            poseStack.mulPose(new Quaternionf().rotateX(Mth.PI));
+            poseStack.rotate(new Quaternionf().rotateX(Mth.PI));
             poseStack.translate(0, -1, 0);
-            poseStack.mulPose(new Quaternionf().rotateX(Mth.PI / 2f).rotateY(abs.slimyboyos$getId() % 360));
+            poseStack.rotate(new Quaternionf().rotateX(Mth.PI / 2f).rotateY(abs.slimyboyos$getId() % 360));
             poseStack.translate(0, -(4 * 0.0626), 0);
             poseStack.translate(0, 0, -0.0626 / 4);
-            poseStack.mulPose(new Quaternionf().rotateY(Mth.PI / 2f));
+            poseStack.rotate(new Quaternionf().rotateY(Mth.PI / 2f));
             itemState.submit(poseStack, collector, i, OverlayTexture.NO_OVERLAY, state.outlineColor);
             poseStack.popPose();
             
